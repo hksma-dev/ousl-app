@@ -1,0 +1,79 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "gate_1",
+        "name": "Gate 1",
+        "type": "gate",
+        "floor": 0,
+        "floor_message": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [79.8866769, 6.8831772]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "gate_2",
+        "name": "Gate 2",
+        "type": "gate",
+        "floor": 0,
+        "floor_message": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [79.8861093, 6.8829048]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "j1",
+        "name": "Junction 1",
+        "type": "junction",
+        "floor": 0,
+        "floor_message": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [79.8863837, 6.8829612]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "seg_gate1_to_j1",
+        "from": "gate_1",
+        "to": "j1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [79.8866769, 6.8831772],
+          [79.8866722, 6.8829095],
+          [79.8863837, 6.8829612]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "seg_j1_to_gate2",
+        "from": "j1",
+        "to": "gate_2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [79.8863837, 6.8829612],
+          [79.8861141, 6.8829001],
+          [79.8861093, 6.8829048]
+        ]
+      }
+    }
+  ]
+}
