@@ -1,6 +1,9 @@
 {
   "type": "FeatureCollection",
-  "last_updated": "2026-12-30",
+  "metadata": {
+    "last_updated": "2026-12-30",
+    "version": "1.0.1"
+  },
   "features": [
     {
       "type": "Feature",
@@ -9,7 +12,8 @@
         "name": "Gate 1",
         "type": "gate",
         "floor": 0,
-        "floor_message": ""
+        "floor_message": "",
+        "always_visible": false
       },
       "geometry": {
         "type": "Point",
@@ -23,7 +27,8 @@
         "name": "Gate 2",
         "type": "gate",
         "floor": 0,
-        "floor_message": ""
+        "floor_message": "",
+        "always_visible": false
       },
       "geometry": {
         "type": "Point",
@@ -37,11 +42,42 @@
         "name": "Junction 1",
         "type": "junction",
         "floor": 0,
-        "floor_message": ""
+        "floor_message": "",
+        "always_visible": false
       },
       "geometry": {
         "type": "Point",
         "coordinates": [79.8863837, 6.8829612]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "toilet_1",
+        "name": "Toilet",
+        "type": "toilet",
+        "floor": 0,
+        "floor_message": "",
+        "always_visible": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [79.8866422, 6.8829229]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "canteen_1",
+        "name": "Canteen",
+        "type": "canteen",
+        "floor": 0,
+        "floor_message": "",
+        "always_visible": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [79.8851523, 6.8828154]
       }
     },
     {
