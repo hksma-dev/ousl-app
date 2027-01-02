@@ -4,105 +4,97 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "Toilet"
+        "id": "toilet_1",
+        "name": "Toilet",
+        "type": "toilet"
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          79.8866443,
-          6.8829193
-        ]
+        "coordinates": [79.8866443, 6.8829193]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "name": "Toilet"
+        "id": "toilet_2",
+        "name": "Toilet",
+        "type": "toilet"
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          79.8865519,
-          6.8833233
-        ]
+        "coordinates": [79.8865519, 6.8833233]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "name": "Toilet"
+        "id": "toilet_3",
+        "name": "Toilet",
+        "type": "toilet"
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          79.8852199,
-          6.8826395
-        ]
+        "coordinates": [79.8852199, 6.8826395]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "name": "Toilet"
+        "id": "toilet_4",
+        "name": "Toilet",
+        "type": "toilet"
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          79.8851762,
-          6.8837381
-        ]
+        "coordinates": [79.8851762, 6.8837381]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "name": "Toilet"
+        "id": "toilet_5",
+        "name": "Toilet",
+        "type": "toilet"
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          79.8848679,
-          6.8826681
-        ]
+        "coordinates": [79.8848679, 6.8826681]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "name": "Toilet"
+        "id": "toilet_6",
+        "name": "Toilet",
+        "type": "toilet"
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          79.8839828,
-          6.8843447
-        ]
+        "coordinates": [79.8839828, 6.8843447]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "name": "Toilet"
+        "id": "toilet_7",
+        "name": "Toilet",
+        "type": "toilet"
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          79.8837358,
-          6.8853191
-        ]
+        "coordinates": [79.8837358, 6.8853191]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "name": "Toilet"
+        "id": "toilet_8",
+        "name": "Toilet",
+        "type": "toilet"
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          79.8829357,
-          6.8861476
-        ]
+        "coordinates": [79.8829357, 6.8861476]
       }
     }
   ]
